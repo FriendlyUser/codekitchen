@@ -79,11 +79,12 @@ kbd{background:var(--paper);border:1px solid var(--line);border-bottom-width:2px
 .serv-chip button:hover{background:var(--accent-soft)}
 
 .canvas-wrap{position:relative;border:2px solid var(--line);border-radius:20px;overflow:hidden;background:#F3E6CF;box-shadow:0 20px 48px rgba(62,40,18,.20)}
+.canvas-wrap::after{content:"";position:absolute;inset:0;border-radius:18px;box-shadow:inset 0 0 90px rgba(62,40,18,.26),inset 0 -36px 70px rgba(62,40,18,.16);pointer-events:none}
 #stage{display:block;width:100%;height:auto;aspect-ratio:960/600}
-.stage-badge{position:absolute;top:12px;background:rgba(255,253,248,.94);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:700;pointer-events:none;max-width:62%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stage-badge{position:absolute;top:12px;background:rgba(255,253,248,.94);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:700;pointer-events:none;max-width:62%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;z-index:3}
 .stage-badge.tl{left:12px}
 .stage-badge.tr{right:12px;color:var(--accent-dark)}
-.done-banner{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(43,33,24,.38)}
+.done-banner{position:absolute;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;background:rgba(43,33,24,.38)}
 .done-banner[hidden]{display:none}
 .done-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:26px 34px;text-align:center;max-width:400px;margin:16px}
 .done-title{font-family:Georgia,serif;font-size:28px;font-weight:700}
